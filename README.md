@@ -10,7 +10,20 @@
 - https://github.com/Gustavo12386/qualityltda_repositorio_php
 
 ## 🛠️ Tecnologias Utilizadas
-- PHP 8.1/PHPMailer, HTML5 / CSS3, JavaScript(Jquery) 
+- PHP 8.1/PHPMailer, HTML5 / CSS3, JavaScript(Jquery)
+
+## ✨ Funcionalidades
+
+- [ ] Layout responsivo (mobile-first)
+- [ ] Design moderno e padronizado
+- [ ] Navegação otimizada
+
+## 📈 Resultados Alcançados
+
+- [ ] Design moderno e alinhado às tendências atuais
+- [ ] Experiência consistente em todos os dispositivos
+- [ ] Stack tecnológica atualizada (maior segurança, manutenção e escalabilidade)
+- [ ] Fortalecimento da imagem institucional
 
 ## Divisão do Sistema
 O sistema é composto por duas camadas principais: front-end e back-end. No front-end, existem duas interfaces:
